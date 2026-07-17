@@ -1,0 +1,148 @@
+body {
+    margin: 0px;
+    color: #1d3557;
+    font-family: Arial;
+}
+
+#hero {
+    height: 560px;
+    background-image: url("images/cairo.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+}
+
+
+.hero-title {
+    background: #1D3557;
+    color: white;
+
+    padding: 20px 45px;
+
+    font-size: 40px;
+
+    border-radius: 12px;
+}
+
+
+.hero-text {
+    background: #457B9D;
+    color: white;
+
+    width: 80%;
+    max-width: 1050px;
+
+    padding: 20px 30px;
+
+    text-align: center;
+
+    font-size: 25px;
+
+    border-radius: 12px;
+}
+
+
+#activities {
+    display: flex;
+    flex-direction: column;
+    background-color: #F1FAEE;
+    text-align: center;
+    align-items: center;
+    padding-bottom: 30px;
+}
+
+.title-activities {
+    margin: 0px;
+    padding-top: 40px;
+    padding-bottom: 60px;
+}
+
+.activities-content {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+
+}
+
+.pyramids-image {
+    border-radius: 50%;
+    height: 150px;
+    width: 150px;
+}
+
+
+.bazaar-image {
+    border-radius: 50%;
+    height: 150px;
+    width: 150px;
+}
+
+.museum-image {
+    border-radius: 50%;
+    height: 150px;
+    width: 150px;
+}
+
+.first-activitie {
+    width: 400px;
+    padding-left: 40px;
+    padding-right: 40px;
+}
+
+.second-activitie {
+    width: 400px;
+    padding-left: 40px;
+    padding-right: 40px;
+}
+
+.third-activitie {
+    width: 400px;
+    padding-left: 40px;
+    padding-right: 40px;
+}
+
+#card {
+    margin-top: 50px;
+    margin-bottom: 50px;
+    display: flex;
+    justify-content: center;
+}
+
+.card-content {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    background-color: #A8DADC;
+    width: 600px;
+    height: 350px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border-bottom: 10px solid #1D3557;
+    border-radius: 12px;
+}
+
+.card-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding-left: 20px;
+    width: 300px;
+}
+
+.avatar {
+    width: 250px;
+    height: 300px;
+    border-radius: 10px;
+}
